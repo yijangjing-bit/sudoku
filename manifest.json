@@ -1,0 +1,21 @@
+{
+  "name": "老婆專屬數獨隨身玩",
+  "short_name": "數獨隨身玩",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fdf6f0",
+  "theme_color": "#e8a4b8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://fav.farm/🎀",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://fav.farm/🎀",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
